@@ -1,4 +1,4 @@
-# MediNav — AI Health & Affordability Platform
+# MediNav - AI Health & Affordability Platform
 
 > **AI Unleashed 2026 Hackathon — Health & Finance Track**  
 > Bingham University | Team: The Vanguard
